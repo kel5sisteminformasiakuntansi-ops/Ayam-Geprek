@@ -38,14 +38,14 @@ visual direction — read and preserve them on every subsequent build; do not
 re-derive a new direction. The first UI pass must fill these fields in as
 part of that build, not leave them as an empty template.
 
-- Product mode: `operate` | `read` | `persuade` | `experience`
-- Audience and cadence:
-- Visual world (name + the feeling it creates):
-- Palette family + neutral undertone:
-- Type treatment:
-- Composition:
-- Shape language:
-- Anti-references (defaults this app must not drift toward):
+- Product mode: `operate`
+- Audience and cadence: Hungry restaurant customers browsing and ordering quickly.
+- Visual world (name + the feeling it creates): Modern Indonesian comfort food; warm, appetizing, and welcoming.
+- Palette family + neutral undertone: Deep maroon and burgundy with warm off-white, cream, and taupe.
+- Type treatment: Clean sans-serif with bold, compact headlines and restrained uppercase labels.
+- Composition: Spacious centered menu, photographic promotional banner, simple category filters, and responsive cards.
+- Shape language: Soft rounded cards, circular category icons, and pill actions.
+- Anti-references (defaults this app must not drift toward): Generic gray dashboards, neon fast-food clutter, and ornate luxury styling.
 
 ## Agent-Native is structural, not visual
 
