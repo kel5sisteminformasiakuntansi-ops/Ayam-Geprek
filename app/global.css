@@ -365,3 +365,14 @@ footer { background:#531B24; color:#F3ECE2; padding:44px max(28px,calc((100% - 1
   .bento-items { gap:10px; }
   .compact-card .card-image { height:125px; }
 }
+
+.menu-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); align-items:stretch; gap:20px; }
+.menu-grid .menu-card { height:100%; display:flex; flex-direction:column; }
+.menu-grid .card-image { height:190px; flex:none; }
+.menu-grid .card-body { display:flex; flex:1; flex-direction:column; }
+.menu-grid .card-body h3 { min-height:38px; }
+.menu-grid .card-body p { height:34px; }
+.menu-grid .card-bottom { margin-top:auto; }
+.menu-grid .card-skeleton { height:355px; }
+@media(max-width:1000px) { .menu-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:520px) { .menu-grid { gap:10px; } .menu-grid .card-image { height:145px; } .menu-grid .card-body { padding:12px; } .menu-grid .card-body h3 { font-size:13px; } .menu-grid .card-body p { font-size:10px; } .menu-grid .card-bottom strong { font-size:13px; } .menu-grid .card-skeleton { height:300px; } }
